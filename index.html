@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="sridhari - aws consultant, Analyst, Web Developer & UI/UX Enthusiast. Portfolio showcasing projects, skills, and professional experience.">
+  <meta name="keywords" content="sridhari, Data Analyst, Web Developer, Portfolio, Python, SQL, Power BI">
+  <meta name="author" content="sridhari">
+  <title>SRIDHARI VENKATESH | AWS CONSULTANT & DEVOPS ENGINEER</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Loading Screen -->
+  <div id="loader" class="loader" aria-hidden="true">
+    <div class="loader-inner">
+      <div class="loader-ring"></div>
+      <div class="loader-ring loader-ring-2"></div>
+      <p class="loader-text">SRIDHARI VENKATESH</p>
+      <div class="loader-bar"><span></span></div>
+    </div>
+  </div>
+
+  <!-- Cursor Glow -->
+  <div id="cursor-glow" class="cursor-glow" aria-hidden="true"></div>
+
+  <!-- Particles -->
+  <canvas id="particles" aria-hidden="true"></canvas>
+
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+     <link rel="stylesheet" href="style.css">
+    <div class="container nav-container">
+      <a href="#home" class="logo" aria-label="sridhari Home">
+        <span class="logo-icon"><i class="fas fa-code"></i></span>
+        <span class="logo-text">SRIDHARI<span class="accent">.</span></span>
+      </a>
+      <nav class="nav-menu" id="nav-menu" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#certifications" class="nav-link">Certifications</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero section">
+      <div class="hero-bg">
+        <div class="gradient-orb orb-1"></div>
+        <div class="gradient-orb orb-2"></div>
+        <div class="gradient-orb orb-3"></div>
+        <div class="floating-shape shape-1"></div>
+        <div class="floating-shape shape-2"></div>
+        <div class="floating-shape shape-3"></div>
+        <div class="floating-shape shape-4"></div>
+      </div>
+      <div class="container hero-container">
+        <div class="hero-content" data-aos="fade-right" data-aos-duration="1000">
+          <p class="hero-greeting">Hello, I'm</p>
+          <h1 class="hero-name">Sridhari Venkatesh</h1>
+          <h2 class="hero-title">AWS consultant | Devops engineer | Data Analyst | Web Developer </h2>
+          <p class="hero-intro">
+            Motivated IT graduate with a strong foundation in software development and data analysis.
+            I build applications and uncover insights that drive smarter decisions.
+          </p>
+          <p class="typing-text"><span id="typing"></span><span class="typing-cursor">|</span></p>
+          <div class="hero-cta">
+            <a href="assets/resume/sridhari Venkatesh.pdf.pdf" class="btn btn-primary" download>
+              <i class="fas fa-download"></i> Download Resume
+            </a>
+            <a href="#projects" class="btn btn-secondary">
+              <i class="fas fa-folder-open"></i> View Projects
+            </a>
+            <a href="#contact" class="btn btn-outline">
+              <i class="fas fa-paper-plane"></i> Contact Me
+            </a>
+          </div>
+          <div class="hero-social">
+          
+            <a href="https://github.com/" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="mailto:sridharivenkatesh123@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+            <a href="tel:+917339086867" aria-label="Phone"><i class="fas fa-phone"></i></a>
+            <a href="#home" aria-label="Portfolio"><i class="fas fa-globe"></i></a>
+          </div>
+        </div>
+        <div class="hero-visual" data-aos="fade-left" data-aos-duration="1000">
+          <div class="profile-wrapper">
+            <div class="profile-glow"></div>
+            <div class="profile-border">
+              <img src="assets/images/profile.jpeg" alt="sridhari - Profile Photo" class="profile-jpeg" width="320" height="320">
+            </div>
+          </div>
+          <div class="contact-card glass-card">
+            <h3><i class="fas fa-address-card"></i> Contact Info</h3>
+            <ul>
+              <li><i class="fas fa-envelope"></i> sridharivenkatesh123@gmail.com</li>
+              <li><i class="fas fa-phone"></i> +91 7339086867</li>
+              <li><i class="fab fa-linkedin-in"></i> www.linkedin.com/in/sridhari-venkatesh-a2b30a315</li>
+              <li><i class="fas fa-location-dot"></i> Tiruchirappalli, Tamil Nadu</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <a href="#about" class="scroll-indicator" aria-label="Scroll to about section">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <span class="section-tag">About Me</span>
+          <h2 class="section-title">Building scalable cloud <span class="gradient-text"> and web solutions.</span></h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-image" data-aos="fade-right">
+            <div class="about-img-frame glass-card">
+              <img src="assets/images/profile.jpeg" alt="Sridhari venkatesh working" width="400" height="400">
+              <div class="about-badge"><i class="fas fa-award"></i> B.voc.IT Graduate</div>
+            </div>
+          </div>
+          <div class="about-content" data-aos="fade-left">
+            <h3>Professional Summary</h3>
+         <p>Hello, I'm Sridhari V, a Bachelor of Vocation in Information Technology (B.Voc.IT) graduate and an aspiring AWS Consultant, DevOps Engineer, and Web Developer. I am passionate about cloud computing, infrastructure automation, and modern web technologies. With skills in AWS, Linux, Python, CI/CD, Docker, Kubernetes, HTML, CSS, and JavaScript, I focus on building secure, scalable, and efficient solutions while continuously expanding my expertise in cloud and DevOps practices.
+</p>
+            <div class="about-strengths">
+              <span class="strength-tag"><i class="fas fa-check"></i> Problem Solving</span>
+              <span class="strength-tag"><i class="fas fa-check"></i> Leadership</span>
+              <span class="strength-tag"><i class="fas fa-check"></i> Communication</span>
+              <span class="strength-tag"><i class="fas fa-check"></i> Team Collaboration</span>
+              <span class="strength-tag"><i class="fas fa-check"></i> Continuous Learning</span>
+            </div>
+            <div class="counter-grid">
+              <div class="counter-item glass-card">
+                <span class="counter" data-target="6">0</span>
+                <p>Projects Completed</p>
+              </div>
+              <div class="counter-item glass-card">
+                <span class="counter" data-target="4">0</span>
+                <p>Certifications Earned</p>
+              </div>
+              <div class="counter-item glass-card">
+                <span class="counter" data-target="20">0</span>
+                <p>Skills Acquired</p>
+              </div>
+              <div class="counter-item glass-card">
+                <span class="counter" data-target="0">0</span>
+                <p>Years Experience</p>
+              </div>
+            </div>
+          </div>
+        </div>
+       
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content glass-card">
+                <span class="timeline-year">2022–2025</span>
+                <h4>B.Voc Information Technology</h4>
+                <p>Graduated from Bishop Heber College with 84.57%. Developed multiple web and mobile projects.</p>
+              </div>
+            </div>
+    
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="education section">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <span class="section-tag">Education</span>
+          <h2 class="section-title">My <span class="gradient-text">Academic Journey</span></h2>
+        </div>
+        <div class="education-grid">
+      
+          <article class="edu-card glass-card" data-aos="fade-up" data-aos-delay="200">
+            <div class="edu-icon"><i class="fas fa-university"></i></div>
+            <span class="edu-year">2022 – 2025</span>
+            <h3>B.Voc Information Technology</h3>
+            <p class="edu-institution">Bishop Heber College, Trichy</p>
+            <p>Comprehensive vocational training in software development, databases, and project management.</p>
+            <div class="edu-achievement"><i class="fas fa-star"></i> Aggregate: 84.57%</div>
+          </article>
+          <article class="edu-card glass-card" data-aos="fade-up" data-aos-delay="300">
+            <div class="edu-icon"><i class="fas fa-school"></i></div>
+            <span class="edu-year">2022</span>
+            <h3>Higher Secondary (Grade 12)</h3>
+            <p class="edu-institution">periyar maniyammai hr.sec school, Trichy</p>
+            <p>State Board — commerce stream with strong performance in computer application.</p>
+            <div class="edu-achievement"><i class="fas fa-star"></i> Score: 76.8%</div>
+          </article>
+          <article class="edu-card glass-card" data-aos="fade-up" data-aos-delay="400">
+            <div class="edu-icon"><i class="fas fa-book"></i></div>
+            <span class="edu-year">2020</span>
+            <h3>Secondary (Grade 10)</h3>
+            <p class="edu-institution">st.anthony's matriculation school,Trichy</p>
+            <p>State Board — Outstanding academic performance establishing foundation.</p>
+            <div class="edu-achievement"><i class="fas fa-star"></i> Score: 75.8%</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills section">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <span class="section-tag">Skills</span>
+          <h2 class="section-title">Technical <span class="gradient-text">Expertise</span></h2>
+        </div>
+
+        <div class="skill-category glass-card" data-aos="zoom-in" data-aos-delay="400">
+  <div class="category-header">
+    <i class="fas fa-cloud"></i>
+    <h3>AWS & DevOps Skills</h3>
+  </div>
+
+  <div class="skill-list">
+
+    <div class="skill-item">
+      <div class="skill-info">
+        <span><i class="fab fa-aws"></i> AWS Cloud Services</span>
+        <span>30%</span>
+      </div>
+      <div class="progress-bar">
+        <div class="progress" data-width="90"></div>
+      </div>
+    </div>
+
+    <div class="skill-item">
+      <div class="skill-info">
+        <span><i class="fas fa-code-branch"></i> CI/CD Pipelines</span>
+        <span>Loading</span>
+      </div>
+      <div class="progress-bar">
+        <div class="progress" data-width="88"></div>
+      </div>
+    </div>
+
+    <div class="skill-item">
+      <div class="skill-info">
+        <span><i class="fab fa-docker"></i> Docker & Containers</span>
+        <span>Loading</span>
+      </div>
+      <div class="progress-bar">
+        <div class="progress" data-width="85"></div>
+      </div>
+    </div>
+
+    <div class="skill-item">
+      <div class="skill-info">
+        <span><i class="fas fa-server"></i> Linux Administration</span>
+        <span>Loading</span>
+      </div>
+      <div class="progress-bar">
+        <div class="progress" data-width="92"></div>
+      </div>
+    </div>
+
+    <div class="skill-item">
+      <div class="skill-info">
+        <span><i class="fas fa-network-wired"></i> Infrastructure Automation</span>
+        <span>Loading</span>
+      </div>
+      <div class="progress-bar">
+        <div class="progress" data-width="86"></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+        <div class="skills-categories">
+          <div class="skill-category glass-card" data-aos="zoom-in" data-aos-delay="100">
+            <div class="category-header">
+              <i class="fas fa-chart-line"></i>
+              <h3>Data Analytics</h3>
+            </div>
+            <div class="skill-list">
+              <div class="skill-item"><div class="skill-info"><span><i class="fas fa-file-excel"></i> Excel</span><span>90%</span></div><div class="progress-bar"><div class="progress" data-width="90"></div></div></div>
+              <div class="skill-item"><div class="skill-info"><span><i class="fas fa-database"></i> SQL</span><span>85%</span></div><div class="progress-bar"><div class="progress" data-width="85"></div></div></div>
+              <div class="skill-item"><div class="skill-info"><span><i class="fas fa-chart-pie"></i> Power BI</span><span>80%</span></div><div class="progress-bar"><div class="progress" data-width="80"></div></div></div>
+              <div class="skill-item"><div class="skill-info"><span><i class="fab fa-python"></i> Python</span><span>85%</span></div><div class="progress-bar"><div class="progress" data-width="85"></div></div></div>
+              <div class="skill-item"><div class="skill-info"><span><i class="fas fa-chart-bar"></i> Data Visualization</span><span>82%</span></div><div class="progress-bar"><div class="progress" data-width="82"></div></div></div>
+            </div>
+          </div>
+          <div class="skill-category glass-card" data-aos="zoom-in" data-aos-delay="200">
+            <div class="category-header">
+              <i class="fas fa-code"></i>
+              <h3>Web Development</h3>
+            </div>
+            <div class="skill-list">
+              <div class="skill-item"><div class="skill-info"><span><i class="fab fa-html5"></i> HTML</span><span>92%</span></div><div class="progress-bar"><div class="progress" data-width="92"></div></div></div>
+              <div class="skill-item"><div class="skill-info"><span><i class="fab fa-css3-alt"></i> CSS</span><span>88%</span></div><div class="progress-bar"><div class="progress" data-width="88"></div></div></div>
+              <div class="skill-item"><div class="skill-info"><span><i class="fab fa-js"></i> JavaScript</span><span>80%</span></div><div class="progress-bar"><div class="progress" data-width="80"></div></div></div>
+              <div class="skill-item"><div class="skill-info"><span><i class="fab fa-php"></i> PHP</span><span>78%</span></div><div class="progress-bar"><div class="progress" data-width="78"></div></div></div>
+              <div class="skill-item"><div class="skill-info"><span><i class="fas fa-flask"></i> Flask</span><span>82%</span></div><div class="progress-bar"><div class="progress" data-width="82"></div></div></div>
+              <div class="skill-item"><div class="skill-info"><span><i class="fas fa-leaf"></i> Django</span><span>70%</span></div><div class="progress-bar"><div class="progress" data-width="70"></div></div></div>
+            </div>
+          </div>
+         
+          <div class="skill-category glass-card" data-aos="zoom-in" data-aos-delay="400">
+            <div class="category-header">
+              <i class="fas fa-users"></i>
+              <h3>Professional Skills</h3>
+            </div>
+            <div class="skill-list">
+              <div class="skill-item"><div class="skill-info"><span><i class="fas fa-people-group"></i> Teamwork</span><span>90%</span></div><div class="progress-bar"><div class="progress" data-width="90"></div></div></div>
+              <div class="skill-item"><div class="skill-info"><span><i class="fas fa-comments"></i> Communication</span><span>88%</span></div><div class="progress-bar"><div class="progress" data-width="88"></div></div></div>
+              <div class="skill-item"><div class="skill-info"><span><i class="fas fa-person-chalkboard"></i> Presentation</span><span>85%</span></div><div class="progress-bar"><div class="progress" data-width="85"></div></div></div>
+              <div class="skill-item"><div class="skill-info"><span><i class="fas fa-lightbulb"></i> Problem Solving</span><span>92%</span></div><div class="progress-bar"><div class="progress" data-width="92"></div></div></div>
+              <div class="skill-item"><div class="skill-info"><span><i class="fas fa-crown"></i> Leadership</span><span>86%</span></div><div class="progress-bar"><div class="progress" data-width="86"></div></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects section">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <span class="section-tag">Portfolio</span>
+          <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+        </div>
+        <div class="projects-grid">
+          <article class="project-card glass-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="project-image proj-1"><i class="fas fa-plane-departure"></i></div>
+            <div class="project-body">
+              <span class="project-status completed">Completed</span>
+              <h3>Online food ordering system</h3>
+              <p>Full-featured online platform with ordering foods with seamless user experience.</p>
+              <div class="project-features"><span><i class="fas fa-check"></i> ordering System</span><span><i class="fas fa-check"></i> Package Management</span></div>
+              <div class="tech-badges"><span>Python</span><span>Flask</span><span>SQLite</span></div>
+              <div class="project-actions">
+                <a href="#" class="btn btn-sm btn-primary"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                <a href="#" class="btn btn-sm btn-outline"><i class="fab fa-github"></i> GitHub</a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card glass-card" data-aos="fade-up" data-aos-delay="150">
+            <div class="project-image proj-2"><i class="fas fa-gift"></i></div>
+            <div class="project-body">
+              <span class="project-status completed">Completed</span>
+              <h3>Laundry Management System</h3>
+              <p>Laundry process tracking ,customer details tracking, and reporting.</p>
+              <div class="project-features"><span><i class="fas fa-check"></i> Inventory Control</span><span><i class="fas fa-check"></i> Sales Reports</span></div>
+              <div class="tech-badges"><span>C</span><span>Data Structures</span></div>
+              <div class="project-actions">
+                <a href="#" class="btn btn-sm btn-primary"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                <a href="#" class="btn btn-sm btn-outline"><i class="fab fa-github"></i> GitHub</a>
+              </div>
+            </div>
+          </article>
+         
+          <article class="project-card glass-card" data-aos="fade-up" data-aos-delay="250">
+            <div class="project-image proj-4"><i class="fas fa-laptop"></i></div>
+            <div class="project-body">
+              <span class="project-status completed">Completed</span>
+              <h3>Computer Accessories Shop</h3>
+              <p>Desktop application for managing computer accessories inventory with secure database operations.</p>
+              <div class="project-features"><span><i class="fas fa-check"></i> Secure DB</span><span><i class="fas fa-check"></i> Performance Optimized</span></div>
+              <div class="tech-badges"><span>Java</span><span>MySQL</span><span>NetBeans</span></div>
+              <div class="project-actions">
+                <a href="#" class="btn btn-sm btn-primary"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                <a href="#" class="btn btn-sm btn-outline"><i class="fab fa-github"></i> GitHub</a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card glass-card" data-aos="fade-up" data-aos-delay="300">
+            <div class="project-image proj-5"><i class="fas fa-user-astronaut"></i></div>
+            <div class="project-body">
+              <span class="project-status in-progress">In Progress</span>
+              <h3>Portfolio Website</h3>
+              <p>Premium personal portfolio with glassmorphism design, animations, and responsive layout.</p>
+              <div class="project-features"><span><i class="fas fa-check"></i> Responsive Design</span><span><i class="fas fa-check"></i> Animations</span></div>
+              <div class="tech-badges"><span>HTML</span><span>CS</span><span>JavaScript</span></div>
+              <div class="project-actions">
+                <a href="#home" class="btn btn-sm btn-primary"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                <a href="#" class="btn btn-sm btn-outline"><i class="fab fa-github"></i> GitHub</a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card glass-card" data-aos="fade-up" data-aos-delay="350">
+            <div class="project-image proj-6"><i class="fas fa-chart-area"></i></div>
+            <div class="project-body">
+              <span class="project-status completed">Completed</span>
+              <h3>Data Analytics Dashboard</h3>
+              <p>Interactive dashboard for visualizing corona data analysis with charts, KPIs, and data insights.</p>
+              <div class="project-features"><span><i class="fas fa-check"></i> KPI Tracking</span><span><i class="fas fa-check"></i> Interactive Charts</span></div>
+              <div class="tech-badges"><span>Power BI</span><span>Excel</span><span>Python</span></div>
+              <div class="project-actions">
+                <a href="#" class="btn btn-sm btn-primary"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                <a href="#" class="btn btn-sm btn-outline"><i class="fab fa-github"></i> GitHub</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="certifications section">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <span class="section-tag">Credentials</span>
+          <h2 class="section-title">My <span class="gradient-text">Certifications</span></h2>
+        </div>
+        <div class="cert-grid">
+          
+           <article class="cert-card glass-card" data-aos="flip-left" data-aos-delay="150">
+            <div class="cert-icon"><i class="fas fa-database"></i></div>
+            <h3>AWS & Devops</h3>
+            <p>PLACEMENT POINT SOLUTION — Currently pursuing AWS & DevOps training with hands-on learning in cloud computing, CI/CD pipelines, Docker, Kubernetes, Linux, and infrastructure automation.</p>
+            <a href="#" class="btn btn-sm btn-outline"><i class="fas fa-certificate"></i> View Certificate</a>
+          </article>
+
+          <article class="cert-card glass-card" data-aos="flip-left" data-aos-delay="150">
+            <div class="cert-icon"><i class="fas fa-database"></i></div>
+            <h3>Data Analysis</h3>
+            <p>ITSTU2PRO INSTITUTE — Advanced SQL queries, data investigation, and analytical techniques.</p>
+            <a href="#" class="btn btn-sm btn-outline"><i class="fas fa-certificate"></i> View Certificate</a>
+          </article>
+          
+          <article class="cert-card glass-card" data-aos="flip-left" data-aos-delay="250">
+            <div class="cert-icon"><i class="fab fa-linkedin"></i></div>
+            <h3>Python programming</h3>
+            <p>CYBERNAUT INSTITUTE - Completed Python Programming training, gaining hands-on experience in automation, scripting, object-oriented programming, and real-world application development.</p>
+            <a href="#" class="btn btn-sm btn-outline"><i class="fas fa-certificate"></i> View Certificate</a>
+          </article>
+       
+          <article class="cert-card glass-card" data-aos="flip-left" data-aos-delay="350">
+            <div class="cert-icon"><i class="fas fa-microchip"></i></div>
+            <h3>Computer Hardware & Networking</h3>
+            <p>SYSTECH Academy — Hardware fundamentals and network infrastructure knowledge.</p>
+            <a href="#" class="btn btn-sm btn-outline"><i class="fas fa-certificate"></i> View Certificate</a>
+          </article>
+          <article class="cert-card glass-card" data-aos="flip-left" data-aos-delay="400">
+            <div class="cert-icon"><i class="fas fa-cogs"></i></div>
+            <h3>Value Added Course on Robotics</h3>
+            <p>Department of IT, BHC — Robotics fundamentals and practical automation concepts.</p>
+            <a href="#" class="btn btn-sm btn-outline"><i class="fas fa-certificate"></i> View Certificate</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience section">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <span class="section-tag">Experience</span>
+          <h2 class="section-title">Professional <span class="gradient-text">Timeline</span></h2>
+        </div>
+        <div class="exp-timeline">
+          <div class="exp-item" data-aos="fade-right">
+            <div class="exp-marker"><i class="fas fa-briefcase"></i></div>
+            <div class="exp-content glass-card">
+              <span class="exp-date">2022 – 2025</span>
+              <h3>Member of fine arts — fine arts Department</h3>
+              <p class="exp-org">Bishop Heber College, Trichy</p>
+              <p>Led the Fine arts association, organized fine arts events, workshops and programs.</p>
+            </div>
+          </div>
+          
+          </div>
+          <div class="exp-item" data-aos="fade-right">
+            <div class="exp-marker"><i class="fas fa-laptop-code"></i></div>
+            <div class="exp-content glass-card">
+              <span class="exp-date">2022 – 2025</span>
+              <h3>Academic Projects & Development</h3>
+              <p class="exp-org">Bishop Heber College, Trichy</p>
+              <p>Developed 6+ full-stack applications including web, mobile, and desktop systems during B.Voc program.</p>
+            </div>
+          </div>
+          <div class="exp-item" data-aos="fade-left">
+            <div class="exp-marker"><i class="fas fa-handshake"></i></div>
+            <div class="exp-content glass-card">
+              <span class="exp-date">Present</span>
+              <h3>Freelance Web Development</h3>
+              <p class="exp-org">Independent</p>
+              <p>Building responsive websites for clients.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- Statistics Section -->
+    <section id="statistics" class="statistics section">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat-item glass-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="stat-icon"><i class="fas fa-project-diagram"></i></div>
+            <span class="stat-number counter" data-target="8">0</span>
+            <p>Projects Completed</p>
+          </div>
+          <div class="stat-item glass-card" data-aos="fade-up" data-aos-delay="200">
+            <div class="stat-icon"><i class="fas fa-certificate"></i></div>
+            <span class="stat-number counter" data-target="5">0</span>
+            <p>Certifications</p>
+          </div>
+          <div class="stat-item glass-card" data-aos="fade-up" data-aos-delay="300">
+            <div class="stat-icon"><i class="fas fa-tools"></i></div>
+            <span class="stat-number counter" data-target="20">0</span>
+            <p>Technologies Learned</p>
+          </div>
+          <div class="stat-item glass-card" data-aos="fade-up" data-aos-delay="400">
+            <div class="stat-icon"><i class="fas fa-smile"></i></div>
+            <span class="stat-number counter" data-target="5">0</span>
+            <p>Happy Clients</p>
+          </div>
+          <div class="stat-item glass-card" data-aos="fade-up" data-aos-delay="500">
+            <div class="stat-icon"><i class="fas fa-clock"></i></div>
+            <span class="stat-number counter" data-target="1200">0</span>
+            <p>Learning Hours</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+   <div class="section-header" data-aos="fade-up">
+  <span class="section-tag">Services</span>
+  <h2 class="section-title">What I <span class="gradient-text">Offer</span></h2>
+</div>
+
+<div class="services-grid">
+
+  <article class="service-card glass-card" data-aos="fade-up" data-aos-delay="100">
+    <div class="service-icon"><i class="fas fa-cloud"></i></div>
+    <h3>AWS Cloud Solutions</h3>
+    <p>Design, deploy, and manage secure, scalable, and cost-effective cloud infrastructure on AWS.</p>
+  </article>
+
+  <article class="service-card glass-card" data-aos="fade-up" data-aos-delay="200">
+    <div class="service-icon"><i class="fas fa-cogs"></i></div>
+    <h3>DevOps Automation</h3>
+    <p>Implement CI/CD pipelines, infrastructure automation, and monitoring solutions to accelerate software delivery.</p>
+  </article>
+
+  <article class="service-card glass-card" data-aos="fade-up" data-aos-delay="300">
+    <div class="service-icon"><i class="fas fa-laptop-code"></i></div>
+    <h3>Web Development</h3>
+    <p>Build responsive, modern, and user-friendly websites using HTML, CSS, JavaScript, and modern frameworks.</p>
+  </article>
+
+  <article class="service-card glass-card" data-aos="fade-up" data-aos-delay="400">
+    <div class="service-icon"><i class="fas fa-server"></i></div>
+    <h3>Infrastructure Management</h3>
+    <p>Manage Linux servers, cloud resources, networking, security, and system performance optimization.</p>
+  </article>
+
+  <article class="service-card glass-card" data-aos="fade-up" data-aos-delay="500">
+    <div class="service-icon"><i class="fas fa-shield-alt"></i></div>
+    <h3>Cloud Security</h3>
+    <p>Enhance cloud security through IAM, network security, encryption, compliance, and best practices.</p>
+  </article>
+
+  <article class="service-card glass-card" data-aos="fade-up" data-aos-delay="600">
+    <div class="service-icon"><i class="fas fa-database"></i></div>
+    <h3>Database & Storage Solutions</h3>
+    <p>Configure and manage databases, backups, storage services, and disaster recovery solutions.</p>
+  </article>
+
+</div>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials section">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <span class="section-tag">Testimonials</span>
+          <h2 class="section-title">Client <span class="gradient-text">Feedback</span></h2>
+        </div>
+        <div class="testimonial-slider" data-aos="fade-up">
+          <div class="testimonial-track" id="testimonial-track">
+            <div class="testimonial-slide active">
+              <div class="testimonial-card glass-card">
+                <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                <p>"Sridhari delivered an exceptional website. Her attention to detail and technical skills exceeded our expectations."</p>
+                <div class="testimonial-author">
+                  <div class="author-avatar">DR</div>
+                  <div><h4>Dr. J. John Raybin Jose</h4><span>Head, Dept. of IT — BHC</span></div>
+                </div>
+              </div>
+            </div>
+            <div class="testimonial-slide">
+              <div class="testimonial-card glass-card">
+                <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                <p>"A dedicated student with strong problem-solving abilities. Her data analytics projects demonstrate both creativity and analytical rigor."</p>
+                <div class="testimonial-author">
+                  <div class="author-avatar">DR</div>
+                  <div><h4>Dr. Uma Maheswari</h4><span>trainer — ITSTU2PRO</span></div>
+                </div>
+              </div>
+            </div>
+            <div class="testimonial-slide">
+              <div class="testimonial-card glass-card">
+                <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                <p>"Outstanding leadership as fine arts club member. Sridhari venkatesh consistently demonstrates professionalism."</p>
+                <div class="testimonial-author">
+                  <div class="author-avatar">MR</div>
+                  <div><h4>Mr. Suthan Raj</h4><span>Fine arts club coordinator — BHC</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-controls">
+            <button class="testimonial-btn prev" id="testimonial-prev" aria-label="Previous testimonial"><i class="fas fa-chevron-left"></i></button>
+            <div class="testimonial-dots" id="testimonial-dots"></div>
+            <button class="testimonial-btn next" id="testimonial-next" aria-label="Next testimonial"><i class="fas fa-chevron-right"></i></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <span class="section-tag">Contact</span>
+          <h2 class="section-title">Let's Work <span class="gradient-text">Together</span></h2>
+        </div>
+        <div class="contact-grid">
+          <form class="contact-form glass-card" id="contact-form" data-aos="fade-right" novalidate>
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" name="name" placeholder="Your name" required>
+              <span class="form-error" id="name-error"></span>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="your@email.com" required>
+              <span class="form-error" id="email-error"></span>
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="Project inquiry" required>
+              <span class="form-error" id="subject-error"></span>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+              <span class="form-error" id="message-error"></span>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              <i class="fas fa-paper-plane"></i> Send Message
+            </button>
+            <div class="form-success" id="form-success" hidden>
+              <i class="fas fa-check-circle"></i> Thank you! Your message has been sent successfully.
+            </div>
+          </form>
+          <div class="contact-info" data-aos="fade-left">
+            <div class="contact-info-card glass-card">
+              <i class="fas fa-phone"></i>
+              <h4>Phone</h4>
+              <a href="tel:+917339086867">+91 7339086867</a>
+            </div>
+            <div class="contact-info-card glass-card">
+              <i class="fas fa-envelope"></i>
+              <h4>Email</h4>
+              <a href="mailto:sridharivenkatesh123@gmail.com">sridharivenkatesh123@gmail.com</a>
+            </div>
+            <div class="contact-info-card glass-card">
+              <i class="fab fa-linkedin-in"></i>
+              <h4>LinkedIn</h4>
+              <a href="www.linkedin.com/in/sridhari-venkatesh-a2b30a315" target="_blank" rel="noopener noreferrer">Sridhari Venkatesh</a>
+            </div>
+            <div class="contact-info-card glass-card">
+              <i class="fab fa-github"></i>
+              <h4>GitHub</h4>
+              <a href="https://github.com/" target="_blank" rel="noopener noreferrer">github.com/Sridhari</a>
+            </div>
+            <div class="contact-info-card glass-card">
+              <i class="fas fa-location-dot"></i>
+              <h4>Location</h4>
+              <p>Tiruchirappalli, Tamil Nadu, India</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-bg"></div>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="logo">
+            <span class="logo-icon"><i class="fas fa-code"></i></span>
+            <span class="logo-text">SRI<span class="accent">.</span></span>
+          </a>
+          <p>AWS Consultant & DevOps Engineer specializing in cloud infrastructure, automation, CI/CD pipelines, and scalable solutions.</p> 
+          <div class="footer-social">
+            <a href="www.linkedin.com/in/sridhari-venkatesh-a2b30a315" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://github.com/" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="mailto:sridharivenkatesh123@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+            <a href="tel:+918754036697" aria-label="Phone"><i class="fas fa-phone"></i></a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="assets/resume/Nandhakumar_Resume.pdf" download>Resume</a></li>
+            <li><a href="#certifications">Certifications</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Sridhari Venkatesh. All rights reserved.</p>
+        <button id="back-to-top" class="back-to-top" aria-label="Back to top">
+          <i class="fas fa-arrow-up"></i>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
